@@ -1,6 +1,7 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
 import { RequiereRol } from './auth/RequiereRol'
 import { Marco } from './components/Marco'
+import { Animales } from './pages/Animales'
 import { DefinirClave } from './pages/DefinirClave'
 import { Inicio } from './pages/Inicio'
 import { Login } from './pages/Login'
@@ -22,6 +23,7 @@ export default function App() {
           }
         >
           <Route index element={<Inicio />} />
+          <Route path="animales" element={<Animales />} />
           <Route
             path="usuarios"
             element={

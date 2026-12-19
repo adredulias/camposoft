@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { puedeCargar, useAuth } from '../auth/AuthProvider'
 import { nombreRol } from '../lib/tipos'
 
@@ -12,9 +13,9 @@ export function Inicio() {
           ? 'Podés ver, cargar, editar y dar de baja animales.'
           : 'Podés consultar los animales, sin cambiarlos.'}
       </p>
-      <p className="rounded-lg border border-dashed border-stone-300 bg-white p-4 text-stone-500">
-        El listado de animales llega en el próximo paso.
-      </p>
+      <Link to="/animales" className="self-start rounded-lg bg-lime-800 px-4 py-3 font-semibold text-white hover:bg-lime-900">
+        Ver animales
+      </Link>
     </section>
   )
 }

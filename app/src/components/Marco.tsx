@@ -17,6 +17,9 @@ export function Marco() {
             <NavLink to="/" end className={enlace}>
               Inicio
             </NavLink>
+            <NavLink to="/animales" className={enlace}>
+              Animales
+            </NavLink>
             {rol === 'administrador' && (
               <NavLink to="/usuarios" className={enlace}>
                 Usuarios
